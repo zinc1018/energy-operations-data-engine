@@ -6,7 +6,7 @@ C++ project for utility, grid software, and energy data engineering roles.
 
 - Demonstrate engineering judgment across battery control, grid data, and power-system software.
 - Align the project with roles that sit at the intersection of energy systems, software, and data management.
-- Provide a credible GitHub artifact for utility and industrial power employers, including Hitachi Energy.
+- Provide a credible GitHub artifact for utility and industrial power employers.
 
 ## What It Models
 
@@ -32,7 +32,7 @@ Target role direction:
 - deterministic control and constraint evaluation,
 - Linux/database-aware engineering design.
 
-This is aimed at roles like Hitachi Energy's `Senior Data Management Engineer - Electricity Market`, where the useful overlap is:
+This is aimed at senior energy software and data-management roles where the useful overlap is:
 - power-system reasoning,
 - engineering data modeling,
 - software structure in C++,
@@ -119,7 +119,7 @@ Not implemented yet:
 - `docs/database-schema.md`
 - `docs/design-decisions.md`
 - `docs/grid-operations-scenario.md`
-- `docs/hitachi-fit.md`
+- `docs/role-fit.md`
 
 ## Repository Hygiene
 

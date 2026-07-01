@@ -14,7 +14,7 @@ This is a career-focused engineering project, not a full production grid platfor
 - concise technical documentation.
 
 Primary target role:
-- Hitachi Energy `Senior Data Management Engineer - Electricity Market`
+- senior energy software or data-management engineering role with electricity-market and grid focus
 
 That role emphasizes:
 - electricity market operations,
@@ -33,7 +33,7 @@ Build order for this portfolio thread:
 2. Battery EMS as a scenario inside the broader energy-operations project.
 3. Revisit whether a battery-specific repo is needed only after the energy project is solid.
 
-This keeps the project aligned with the broader Hitachi Energy data-management role instead of narrowing too early.
+This keeps the project aligned with broader energy data-management and engineering software roles instead of narrowing too early.
 
 ## Concept
 
