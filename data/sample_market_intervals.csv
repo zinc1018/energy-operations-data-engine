@@ -1,0 +1,4 @@
+timestamp_epoch_s,site_demand_kw,local_generation_kw,market_price_per_mwh,import_limit_kw,export_limit_kw
+1751385600,120,40,120,100,80
+1751386500,85,110,45,100,80
+1751387400,140,35,130,100,80
